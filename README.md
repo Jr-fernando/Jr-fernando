@@ -1,16 +1,28 @@
-## Hi there 👋
+# 🏆 Central 234+ Ferramentas Gratuitas de IA, Google Veo 3 4K & 21 Bots 24h no Telegram
 
-<!--
-**Jr-fernando/Jr-fernando** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Vitrine Oficial 235+ Ferramentas IA](https://jr-fernando.github.io/viral-ai-tiktok-hub/assets/banners/og-central-235-ferramentas-21-bots.png)](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html)
 
-Here are some ideas to get you started:
+## 🎯 Comece Aqui em 15 Segundos (Grátis + Planos VIP R$ 9,90 PIX / $5 USD)
+- 🎯 **[Quiz Interativo 15s: Descubra Qual dos 21 Robôs Gera Mais Resultado Para Você →](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html)**
+- 🔥 **[Vitrine Oficial de Ofertas Relâmpago (R$ 9,90 PIX / USD / EUR / MXN) →](https://jr-fernando.github.io/viral-ai-tiktok-hub/ofertas-relampago-pix-590-990-telegram-2027.html)**
+- 📍 **[Diagnóstico Google Maps + Secretária IA 24h (0+ Empresas em 12 Capitais) →](https://jr-fernando.github.io/viral-ai-tiktok-hub/diagnostico-gratuito-empresas-google-maps-brasil-2027.html)**
+- 🏆 **[Biolink Oficial & Acesso Rápido aos 21 Bots →](https://sharkbot.com.br/b/radar-renda-ia)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Top 6 Robôs Mais Acessados no Telegram (Teste Grátis em `/start`)
+| Ranking | Robô Oficial 24h | Para Quem É | Acesso Direto |
+| :--- | :--- | :--- | :--- |
+| 🥇 **#1** | **Secretária IA 24h & Google Maps** | Clínicas, Energia Solar, Escolas, Contabilidades e Agências | [**Abrir `@AtendeBotB2BProBot` →**](https://paylume.fans/l/maps-secretaria-ia) |
+| 🥈 **#2** | **120+ Prompts JSON Google Veo 3 4K** | Criadores de Vídeos Virais, FPV Drone, Miniaturas e Comerciais | [**Abrir `@videosviraisiabot` →**](https://paylume.fans/l/veo3-manual-gratis) |
+| 🥉 **#3** | **Divulga Turbo Brasil (R$ 9,90 PIX)** | Divulgar Canais, Lojas, Shopee e Links sem risco de bloqueio | [**Abrir `@DivulgaTurboBRBot` →**](https://paylume.fans/l/kit-divulga-gratis) |
+| 🌟 **#4** | **AnimaHistórias 3D & Parábolas** | Cenas ilustrativas 3D estilo Pixar, Frutas Falantes e Histórias | [**Abrir `@AnimaHistoriasTVBot` →**](https://t.me/AnimaHistoriasTVBot) |
+| 🏷️ **#5** | **Radar Ofertas, Cupons & Bugs VIP** | Alertas instantâneos de descontos reais, milhas e eletrônicos | [**Abrir `@RadarOfertasCuponsBot` →**](https://phantoms.group/l/ofertas-cupons-vip) |
+| 🌍 **#6** | **Global Veo 3 Prompts & Remote USD** | 500+ English Veo 3 JSON Prompts & Remote AI Evaluator Gigs | [**Open `@AIPromptsIncomeBot` →**](https://t.me/AIPromptsIncomeBot) · [**`@RemoteAIGigsUSDVIPBot` →**](https://phantoms.group/l/remote-jobs-vip) |
+
+---
+
+## 📚 Diretórios Buscáveis (234+ Calculadoras HTML & 71 E-books PDF com QR Vetorial)
+- 🇧🇷 **Português:** [234+ Ferramentas Gratuitas de IA](https://jr-fernando.github.io/central-100-ferramentas-gratis-ia-vendas-pix-telegram-2027/) • [71 E-books PDF Grátis](https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html)
+- 🇺🇸 **English:** [234+ Free AI Video & Marketing Calculators](https://jr-fernando.github.io/free-100-ai-marketing-calculators-veo3-telegram-bots-2027/) • [Awesome Google Veo 3 Prompts](https://github.com/Jr-fernando/awesome-google-veo-3-prompts)
+- 🇪🇸🇲🇽 **Español:** [234+ Herramientas Gratis de IA y Ventas](https://jr-fernando.github.io/directorio-100-herramientas-ia-gratis-marketing-ventas-2027/) • [Awesome Herramientas IA](https://github.com/Jr-fernando/awesome-herramientas-ia-gratis-marketing-veo-3)
