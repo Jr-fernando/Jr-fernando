@@ -1,11 +1,11 @@
-# 🏆 Central 244+ Ferramentas Gratuitas de IA, Google Veo 3 4K & 21 Bots 24h no Telegram
+# 🏆 Central 249+ Ferramentas Gratuitas de IA, Google Veo 3 4K & 21 Bots 24h no Telegram
 
 [![Vitrine Oficial 235+ Ferramentas IA](https://jr-fernando.github.io/viral-ai-tiktok-hub/assets/banners/og-central-235-ferramentas-21-bots.png)](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html)
 
 ## 🎯 Comece Aqui em 15 Segundos (Grátis + Planos VIP R$ 9,90 PIX / $5 USD)
 - 🎯 **[Quiz Interativo 15s: Descubra Qual dos 21 Robôs Gera Mais Resultado Para Você →](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html)**
 - 🔥 **[Vitrine Oficial de Ofertas Relâmpago (R$ 9,90 PIX / USD / EUR / MXN) →](https://jr-fernando.github.io/viral-ai-tiktok-hub/ofertas-relampago-pix-590-990-telegram-2027.html)**
-- 📍 **[Diagnóstico Google Maps + Secretária IA 24h (708+ Empresas em 27 Cidades) →](https://jr-fernando.github.io/viral-ai-tiktok-hub/diagnostico-gratuito-empresas-google-maps-brasil-2027.html)**
+- 📍 **[Diagnóstico Google Maps + Secretária IA 24h (755+ Empresas em 29 Cidades) →](https://jr-fernando.github.io/viral-ai-tiktok-hub/diagnostico-gratuito-empresas-google-maps-brasil-2027.html)**
 - 🏆 **[Biolink Oficial & Acesso Rápido aos 21 Bots →](https://sharkbot.com.br/b/radar-renda-ia)**
 
 ---
@@ -22,9 +22,10 @@
 
 ---
 
-## 📚 Diretórios Buscáveis (244+ Calculadoras HTML & 75 E-books PDF com QR Vetorial)
-- 🇧🇷 **Português:** [244+ Ferramentas Gratuitas de IA](https://jr-fernando.github.io/central-100-ferramentas-gratis-ia-vendas-pix-telegram-2027/) • [75 E-books PDF Grátis](https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html)
-- 🇺🇸 **English:** [244+ Free AI Video & Marketing Calculators](https://jr-fernando.github.io/free-100-ai-marketing-calculators-veo3-telegram-bots-2027/) • [Awesome Google Veo 3 Prompts](https://github.com/Jr-fernando/awesome-google-veo-3-prompts)
-- 🇪🇸🇲🇽 **Español:** [244+ Herramientas Gratis de IA y Ventas](https://jr-fernando.github.io/directorio-100-herramientas-ia-gratis-marketing-ventas-2027/) • [Awesome Herramientas IA](https://github.com/Jr-fernando/awesome-herramientas-ia-gratis-marketing-veo-3)
+## 📚 Diretórios Buscáveis (249+ Calculadoras HTML & 77 E-books PDF com QR Vetorial)
+- 🇧🇷 **Português:** [249+ Ferramentas Gratuitas de IA](https://jr-fernando.github.io/central-100-ferramentas-gratis-ia-vendas-pix-telegram-2027/) • [77 E-books PDF Grátis](https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html)
+- 🇺🇸 **English:** [249+ Free AI Video & Marketing Calculators](https://jr-fernando.github.io/free-100-ai-marketing-calculators-veo3-telegram-bots-2027/) • [Awesome Google Veo 3 Prompts](https://github.com/Jr-fernando/awesome-google-veo-3-prompts)
+- 🇪🇸🇲🇽 **Español:** [249+ Herramientas Gratis de IA y Ventas](https://jr-fernando.github.io/directorio-100-herramientas-ia-gratis-marketing-ventas-2027/) • [Awesome Herramientas IA](https://github.com/Jr-fernando/awesome-herramientas-ia-gratis-marketing-veo-3)
 
 - 🏢 **B2B Local SEO & AI Receptionists:** [Awesome Local Business AI & Google Maps SEO](https://github.com/Jr-fernando/awesome-local-business-ai-google-maps-seo)
+- 🤖 **21 AI Telegram Bots Directory:** [Awesome AI Telegram Bots (2027)](https://github.com/Jr-fernando/awesome-ai-telegram-bots-2027)
