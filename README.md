@@ -5,7 +5,7 @@
 ## 🎯 Comece Aqui em 15 Segundos (Grátis + Planos VIP R$ 9,90 PIX / $5 USD)
 - 🎯 **[Quiz Interativo 15s: Descubra Qual dos 21 Robôs Gera Mais Resultado Para Você →](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html)**
 - 🔥 **[Vitrine Oficial de Ofertas Relâmpago (R$ 9,90 PIX / USD / EUR / MXN) →](https://jr-fernando.github.io/viral-ai-tiktok-hub/ofertas-relampago-pix-590-990-telegram-2027.html)**
-- 📍 **[Diagnóstico Google Maps + Secretária IA 24h (965+ Empresas em 42 Cidades) →](https://jr-fernando.github.io/viral-ai-tiktok-hub/diagnostico-gratuito-empresas-google-maps-brasil-2027.html)**
+- 📍 **[Diagnóstico Google Maps + Secretária IA 24h (979+ Empresas em 42 Cidades) →](https://jr-fernando.github.io/viral-ai-tiktok-hub/diagnostico-gratuito-empresas-google-maps-brasil-2027.html)**
 - 🏆 **[Biolink Oficial & Acesso Rápido aos 21 Bots →](https://sharkbot.com.br/b/radar-renda-ia)**
 
 ---
@@ -29,3 +29,5 @@
 
 - 🏢 **B2B Local SEO & AI Receptionists:** [Awesome Local Business AI & Google Maps SEO](https://github.com/Jr-fernando/awesome-local-business-ai-google-maps-seo)
 - 🤖 **21 AI Telegram Bots Directory:** [Awesome AI Telegram Bots (2027)](https://github.com/Jr-fernando/awesome-ai-telegram-bots-2027)
+
+- 🇧🇷 **Awesome Automação Telegram & PIX Brasil (DA 98):** https://github.com/Jr-fernando/awesome-telegram-marketing-automation-pix-brasil
