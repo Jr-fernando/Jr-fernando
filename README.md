@@ -1,11 +1,11 @@
-# 🏆 Central 294+ Ferramentas Gratuitas de IA, Google Veo 3 4K & 21 Bots 24h no Telegram
+# 🏆 Central 300+ Ferramentas Gratuitas de IA, Google Veo 3 4K & 21 Bots 24h no Telegram
 
-[![Vitrine Oficial 235+ Ferramentas IA](https://jr-fernando.github.io/viral-ai-tiktok-hub/assets/banners/og-central-235-ferramentas-21-bots.png)](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html)
+[![Vitrine Oficial 300+ Ferramentas IA](https://jr-fernando.github.io/viral-ai-tiktok-hub/assets/banners/og-central-235-ferramentas-21-bots.png)](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html)
 
 ## 🎯 Comece Aqui em 15 Segundos (Grátis + Planos VIP R$ 9,90 PIX / $5 USD)
 - 🎯 **[Quiz Interativo 15s: Descubra Qual dos 21 Robôs Gera Mais Resultado Para Você →](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html)**
 - 🔥 **[Vitrine Oficial de Ofertas Relâmpago (R$ 9,90 PIX / USD / EUR / MXN) →](https://jr-fernando.github.io/viral-ai-tiktok-hub/ofertas-relampago-pix-590-990-telegram-2027.html)**
-- 📍 **[Diagnóstico Google Maps + Secretária IA 24h (1503+ Empresas em 82 Cidades) →](https://jr-fernando.github.io/viral-ai-tiktok-hub/diagnostico-gratuito-empresas-google-maps-brasil-2027.html)**
+- 📍 **[Diagnóstico Google Maps + Secretária IA 24h (1560+ Empresas em 89 Cidades) →](https://jr-fernando.github.io/viral-ai-tiktok-hub/diagnostico-gratuito-empresas-google-maps-brasil-2027.html)**
 - 🏆 **[Biolink Oficial & Acesso Rápido aos 21 Bots →](https://sharkbot.com.br/b/radar-renda-ia)**
 
 ---
@@ -22,10 +22,10 @@
 
 ---
 
-## 📚 Diretórios Buscáveis (294+ Calculadoras HTML & 96 E-books PDF com QR Vetorial)
-- 🇧🇷 **Português:** [294+ Ferramentas Gratuitas de IA](https://jr-fernando.github.io/central-100-ferramentas-gratis-ia-vendas-pix-telegram-2027/) • [96 E-books PDF Grátis](https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html)
-- 🇺🇸 **English:** [294+ Free AI Video & Marketing Calculators](https://jr-fernando.github.io/free-100-ai-marketing-calculators-veo3-telegram-bots-2027/) • [Awesome Google Veo 3 Prompts](https://github.com/Jr-fernando/awesome-google-veo-3-prompts)
-- 🇪🇸🇲🇽 **Español:** [294+ Herramientas Gratis de IA y Ventas](https://jr-fernando.github.io/directorio-100-herramientas-ia-gratis-marketing-ventas-2027/) • [Awesome Herramientas IA](https://github.com/Jr-fernando/awesome-herramientas-ia-gratis-marketing-veo-3)
+## 📚 Diretórios Buscáveis (300+ Calculadoras HTML & 100 E-books PDF com QR Vetorial)
+- 🇧🇷 **Português:** [300+ Ferramentas Gratuitas de IA](https://jr-fernando.github.io/central-100-ferramentas-gratis-ia-vendas-pix-telegram-2027/) • [100 E-books PDF Grátis](https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html)
+- 🇺🇸 **English:** [300+ Free AI Video & Marketing Calculators](https://jr-fernando.github.io/free-100-ai-marketing-calculators-veo3-telegram-bots-2027/) • [Awesome Google Veo 3 Prompts](https://github.com/Jr-fernando/awesome-google-veo-3-prompts)
+- 🇪🇸🇲🇽 **Español:** [300+ Herramientas Gratis de IA y Ventas](https://jr-fernando.github.io/directorio-100-herramientas-ia-gratis-marketing-ventas-2027/) • [Awesome Herramientas IA](https://github.com/Jr-fernando/awesome-herramientas-ia-gratis-marketing-veo-3)
 
 - 🏢 **B2B Local SEO & AI Receptionists:** [Awesome Local Business AI & Google Maps SEO](https://github.com/Jr-fernando/awesome-local-business-ai-google-maps-seo)
 - 🤖 **21 AI Telegram Bots Directory:** [Awesome AI Telegram Bots (2027)](https://github.com/Jr-fernando/awesome-ai-telegram-bots-2027)
@@ -42,3 +42,5 @@
 - 💬 **Open-Source 1-Line Telegram AI Receptionist Widget CDN (DA 98):** https://github.com/Jr-fernando/telegram-ai-receptionist-widget
 
 - 💬 **Simulador Ao Vivo da Secretária IA 24h (Teste em 3s):** https://jr-fernando.github.io/simulador-ao-vivo-secretaria-ia-24h-google-maps-2027/
+
+- 🏆 **Marco Histórico 300 Ferramentas IA + 100 PDFs + 21 Bots 24h:** https://jr-fernando.github.io/central-300-ferramentas-ia-100-pdfs-21-bots-2027/
